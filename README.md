@@ -125,10 +125,16 @@ captures, source adapters, and internal docs stay out of the public artifact. Al
 runtime URLs are relative so the app works at the GitHub Pages project path.
 
 Pushes to `main` run the pinned GitHub Pages workflow in
-`.github/workflows/deploy-pages.yml`. The intended public URL is:
+`.github/workflows/deploy-pages.yml`. The public app is live at:
 
 <https://lpcode808.github.io/HIDOE-AI-26-app/>
 
-Repository creation and the first push require an authenticated GitHub CLI session
-for the `lpcode808` account. Deployment details and recovery steps are documented
-in [docs/deployment.md](docs/deployment.md).
+Source and deployment history live at
+<https://github.com/lpcode808/HIDOE-AI-26-app>. Deployment details and recovery
+steps are documented in [docs/deployment.md](docs/deployment.md).
+
+## Rights
+
+No open-source license is granted by this repository. Official event copy and
+artwork remain attributable to their source owners; source URLs and capture
+provenance are retained in the repository.

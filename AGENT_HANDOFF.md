@@ -88,9 +88,6 @@ The new foundation separates:
    `npm test` pass; the extractor otherwise returns the dataset to `draft`.
 4. Re-run `npm run data:extract`, `npm run data:build`, and
    `npm test` whenever the public source changes.
-5. Restore GitHub CLI authentication with `gh auth login -h github.com`, create the
-   public `lpcode808/HIDOE-AI-26-app` repository, push `main`, enable Pages with
-   GitHub Actions as its source, and verify the live URL.
 
 ## 2026-06-23 fresh capture pass
 
@@ -106,8 +103,10 @@ The new foundation separates:
 - Made repeat fetches stage a complete snapshot before replacing `scraped/sched/`,
   preventing stale files or a partially written capture after failure.
 - Regenerated runtime data and bumped the offline cache to v7.
-- Confirmed GitHub CLI authentication is restored for `lpcode808`; initial
-  publication can proceed normally.
+- Published the public repository at
+  `https://github.com/lpcode808/HIDOE-AI-26-app`, enabled Pages with GitHub Actions,
+  and verified the live app, banner, manifest, generated data, People route, and a
+  session deep link at `https://lpcode808.github.io/HIDOE-AI-26-app/`.
 
 ## Risks and gotchas
 

@@ -7,6 +7,11 @@
 - Branch: `main`
 - Pages source: GitHub Actions
 
+Initial publication completed 2026-06-23. Workflow run `28059688918` deployed
+commit `2bb6318` successfully after Pages was enabled. The live page, official
+banner, manifest, generated dataset, People route, and a session deep link all
+passed HTTP/browser checks.
+
 ## Release artifact
 
 Run `npm run build`. `scripts/build-pages.mjs` recreates `dist/` from an explicit
