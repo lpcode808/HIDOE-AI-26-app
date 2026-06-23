@@ -4,9 +4,9 @@ export const DATASET_META = Object.freeze({
   "schemaVersion": 1,
   "status": "verified",
   "sourceUrl": "https://hidoeaisummit2026.sched.com",
-  "sourceCapturedAt": "2026-06-21T08:57:36.623Z",
-  "generatedAt": "2026-06-21T17:58:42.270Z",
-  "reviewedAt": "2026-06-21T17:58:01Z",
+  "sourceCapturedAt": "2026-06-23T21:51:16.954Z",
+  "generatedAt": "2026-06-23T21:52:26.717Z",
+  "reviewedAt": "2026-06-23T21:51:58Z",
   "sessionCount": 56,
   "speakerCount": 48,
   "notes": "Times originate in Sched's UTC calendar export and retain ISO timestamps. Detail pages supply full descriptions, rooms, types, and presenter relationships."

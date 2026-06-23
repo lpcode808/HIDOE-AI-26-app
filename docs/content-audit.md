@@ -1,6 +1,6 @@
 # Official content audit
 
-Reviewed 2026-06-21 at 07:58 HST against
+Reviewed again 2026-06-23 at 11:51 HST against
 `https://hidoeaisummit2026.sched.com`.
 
 ## Verification performed
@@ -28,8 +28,13 @@ npm test
 ```
 
 The review marker at `scraped/review.json` applies only to capture
-`2026-06-21T08:57:36.623Z`. The extractor ignores it after any new capture timestamp,
+`2026-06-23T21:51:16.954Z`. The extractor ignores it after any new capture timestamp,
 returning the dataset to `draft` until review is repeated.
+
+The 2026-06-23 normalized result differs from the prior verified capture only in
+capture/review metadata. Session, presenter, track, room, description, and event
+facts are unchanged. The earlier raw capture is preserved at
+`scraped/archive/sched-2026-06-21T085736Z.tar.gz`.
 
 ## Explicit official-source gaps
 

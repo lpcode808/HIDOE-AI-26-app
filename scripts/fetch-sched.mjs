@@ -1,8 +1,11 @@
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, rename, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const BASE_URL = "https://hidoeaisummit2026.sched.com";
-const OUTPUT_DIR = path.resolve("scraped/sched");
+const SCRAPED_DIR = path.resolve("scraped");
+const OUTPUT_DIR = path.join(SCRAPED_DIR, "sched");
+const STAGING_DIR = path.join(SCRAPED_DIR, ".sched-next");
+const BACKUP_DIR = path.join(SCRAPED_DIR, ".sched-previous");
 const USER_AGENT = "HIDOE-AI-26 conference guide source capture/1.0";
 const CONCURRENCY = 6;
 
@@ -60,7 +63,7 @@ async function fetchText(url, attempts = 3) {
 async function capture(entry) {
   const url = new URL(entry.route, BASE_URL).href;
   const body = await fetchText(url);
-  const destination = path.join(OUTPUT_DIR, entry.file);
+  const destination = path.join(STAGING_DIR, entry.file);
   await mkdir(path.dirname(destination), { recursive: true });
   await writeFile(destination, body);
   return { ...entry, url, bytes: Buffer.byteLength(body) };
@@ -80,7 +83,8 @@ async function mapLimited(entries, worker) {
   return results;
 }
 
-await mkdir(OUTPUT_DIR, { recursive: true });
+await rm(STAGING_DIR, { recursive: true, force: true });
+await mkdir(STAGING_DIR, { recursive: true });
 const capturedAt = new Date().toISOString();
 const core = await mapLimited(CORE_PAGES, capture);
 const scheduleHtml = await fetchText(new URL("/list/descriptions", BASE_URL));
@@ -108,5 +112,23 @@ const manifest = {
   speakers
 };
 
-await writeFile(path.join(OUTPUT_DIR, "manifest.json"), `${JSON.stringify(manifest, null, 2)}\n`);
+await writeFile(path.join(STAGING_DIR, "manifest.json"), `${JSON.stringify(manifest, null, 2)}\n`);
+
+await rm(BACKUP_DIR, { recursive: true, force: true });
+let previousCaptureMoved = false;
+try {
+  await rename(OUTPUT_DIR, BACKUP_DIR);
+  previousCaptureMoved = true;
+} catch (error) {
+  if (error.code !== "ENOENT") throw error;
+}
+
+try {
+  await rename(STAGING_DIR, OUTPUT_DIR);
+} catch (error) {
+  if (previousCaptureMoved) await rename(BACKUP_DIR, OUTPUT_DIR);
+  throw error;
+}
+
+await rm(BACKUP_DIR, { recursive: true, force: true });
 console.log(`Captured ${events.length} events and ${speakers.length} speaker profiles from ${BASE_URL}`);

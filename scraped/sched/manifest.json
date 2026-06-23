@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "Sched",
   "sourceUrl": "https://hidoeaisummit2026.sched.com",
-  "capturedAt": "2026-06-21T08:57:36.623Z",
+  "capturedAt": "2026-06-23T21:51:16.954Z",
   "counts": {
     "events": 56,
     "speakers": 48
@@ -13,14 +13,14 @@
       "route": "/",
       "file": "index.html",
       "url": "https://hidoeaisummit2026.sched.com/",
-      "bytes": 133359
+      "bytes": 133694
     },
     {
       "key": "schedule",
       "route": "/list/descriptions",
       "file": "schedule.html",
       "url": "https://hidoeaisummit2026.sched.com/list/descriptions",
-      "bytes": 325790
+      "bytes": 326192
     },
     {
       "key": "speakers",
@@ -66,25 +66,25 @@
       "route": "/event/2PGW7/access-for-all-unlocking-learning-with-assistive-technology-innovation",
       "file": "events/event-2PGW7-access-for-all-unlocking-learning-with-assistive-technology-innovation.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2PGW7/access-for-all-unlocking-learning-with-assistive-technology-innovation",
-      "bytes": 104649
+      "bytes": 104889
     },
     {
       "route": "/event/2PEuO/exploring-kuleana-within-blooms-taxonomy-and-ai",
       "file": "events/event-2PEuO-exploring-kuleana-within-blooms-taxonomy-and-ai.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2PEuO/exploring-kuleana-within-blooms-taxonomy-and-ai",
-      "bytes": 105289
+      "bytes": 105457
     },
     {
       "route": "/event/2P9g6/gemini-in-google-classroom-an-educators-guide",
       "file": "events/event-2P9g6-gemini-in-google-classroom-an-educators-guide.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2P9g6/gemini-in-google-classroom-an-educators-guide",
-      "bytes": 108907
+      "bytes": 109747
     },
     {
       "route": "/event/2P9fv/magicschool-ai-beyond-bringing-the-2026-csta-ai-standards-to-life",
       "file": "events/event-2P9fv-magicschool-ai-beyond-bringing-the-2026-csta-ai-standards-to-life.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2P9fv/magicschool-ai-beyond-bringing-the-2026-csta-ai-standards-to-life",
-      "bytes": 100178
+      "bytes": 100346
     },
     {
       "route": "/event/2P9fg/the-assessment-upgrade-using-statewide-assessment-best-practice-for-your-ai-powered-classroom-assessment",
@@ -96,7 +96,7 @@
       "route": "/event/2P9qx/before-you-press-generate-a-discernment-framework-for-ai-stewardship-decisions",
       "file": "events/event-2P9qx-before-you-press-generate-a-discernment-framework-for-ai-stewardship-decisions.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2P9qx/before-you-press-generate-a-discernment-framework-for-ai-stewardship-decisions",
-      "bytes": 101368
+      "bytes": 101536
     },
     {
       "route": "/event/2KUmI/the-force-multiplier-ai-assisted-pedagogical-leadership",
@@ -108,13 +108,13 @@
       "route": "/event/2PGVU/the-state-of-artificial-intelligence",
       "file": "events/event-2PGVU-the-state-of-artificial-intelligence.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2PGVU/the-state-of-artificial-intelligence",
-      "bytes": 106646
+      "bytes": 106772
     },
     {
       "route": "/event/2PLIW/design-for-intelligence-lab-empowering-student-innovation-through-design-thinking-and-ai",
       "file": "events/event-2PLIW-design-for-intelligence-lab-empowering-student-innovation-through-design-thinking-and-ai.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2PLIW/design-for-intelligence-lab-empowering-student-innovation-through-design-thinking-and-ai",
-      "bytes": 102428
+      "bytes": 102837
     },
     {
       "route": "/event/2PEuR/how-hawaii-students-used-ai-to-deepen-their-creativity",
@@ -126,7 +126,7 @@
       "route": "/event/2P9rL/from-self-reflection-to-action-how-hawaii-doe-and-public-schools-uses-ai-to-surface-student-well-being-trends-before-they-become-crises",
       "file": "events/event-2P9rL-from-self-reflection-to-action-how-hawaii-doe-and-public-schools-uses-ai-to-surface-student-well-being-trends-before-they-become-crises.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2P9rL/from-self-reflection-to-action-how-hawaii-doe-and-public-schools-uses-ai-to-surface-student-well-being-trends-before-they-become-crises",
-      "bytes": 104593
+      "bytes": 104762
     },
     {
       "route": "/event/2P9g7/ai-for-mtss-implementation-practical-workflows-guardrails-and-next-steps",
@@ -138,13 +138,13 @@
       "route": "/event/2P9g0/connecting-with-enehana-technology-aligning-place-and-community-with-ai",
       "file": "events/event-2P9g0-connecting-with-enehana-technology-aligning-place-and-community-with-ai.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2P9g0/connecting-with-enehana-technology-aligning-place-and-community-with-ai",
-      "bytes": 101862
+      "bytes": 102198
     },
     {
       "route": "/event/2PGEK/designing-with-purpose-navigating-the-pbl-project-path-with-google-ai",
       "file": "events/event-2PGEK-designing-with-purpose-navigating-the-pbl-project-path-with-google-ai.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2PGEK/designing-with-purpose-navigating-the-pbl-project-path-with-google-ai",
-      "bytes": 102071
+      "bytes": 102240
     },
     {
       "route": "/event/2P9g9/reclaim-your-day-ai-workflow-hacks-for-leaders-coaches-support-staff",
@@ -180,7 +180,7 @@
       "route": "/event/2PLHS/from-ai-curious-to-ai-driven-level-up-your-google-classroom-with-gemini",
       "file": "events/event-2PLHS-from-ai-curious-to-ai-driven-level-up-your-google-classroom-with-gemini.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2PLHS/from-ai-curious-to-ai-driven-level-up-your-google-classroom-with-gemini",
-      "bytes": 102788
+      "bytes": 103363
     },
     {
       "route": "/event/2P9fd/gemini-for-ngss-assessment-generation",
@@ -192,19 +192,19 @@
       "route": "/event/2P9g3/level-up-building-place-based-hawaii-games-using-gemini-canvas",
       "file": "events/event-2P9g3-level-up-building-place-based-hawaii-games-using-gemini-canvas.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2P9g3/level-up-building-place-based-hawaii-games-using-gemini-canvas",
-      "bytes": 102611
+      "bytes": 102779
     },
     {
       "route": "/event/2PEuL/online-safety-digital-wellness-in-the-age-of-ai",
       "file": "events/event-2PEuL-online-safety-digital-wellness-in-the-age-of-ai.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2PEuL/online-safety-digital-wellness-in-the-age-of-ai",
-      "bytes": 102719
+      "bytes": 103223
     },
     {
       "route": "/event/2P9gG/using-gemini-and-notebooklm-for-student-success",
       "file": "events/event-2P9gG-using-gemini-and-notebooklm-for-student-success.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2P9gG/using-gemini-and-notebooklm-for-student-success",
-      "bytes": 107144
+      "bytes": 107648
     },
     {
       "route": "/event/2PMu4/before-you-press-generate-a-discernment-framework-for-ai-stewardship-decisions",
@@ -234,13 +234,13 @@
       "route": "/event/2P9fs/from-self-reflection-to-action-how-hawaii-doe-and-public-schools-uses-ai-to-surface-student-well-being-trends-before-they-become-crises",
       "file": "events/event-2P9fs-from-self-reflection-to-action-how-hawaii-doe-and-public-schools-uses-ai-to-surface-student-well-being-trends-before-they-become-crises.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2P9fs/from-self-reflection-to-action-how-hawaii-doe-and-public-schools-uses-ai-to-surface-student-well-being-trends-before-they-become-crises",
-      "bytes": 106757
+      "bytes": 107569
     },
     {
       "route": "/event/2P9fx/streamlining-the-system-ai-enhanced-processes-for-program-improvement",
       "file": "events/event-2P9fx-streamlining-the-system-ai-enhanced-processes-for-program-improvement.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2P9fx/streamlining-the-system-ai-enhanced-processes-for-program-improvement",
-      "bytes": 105345
+      "bytes": 105586
     },
     {
       "route": "/event/2PLHW/ai-in-practice-google-ai-workflow-for-teaching-and-training",
@@ -258,13 +258,13 @@
       "route": "/event/2P9fl/sandbox-to-systems-a-journey-in-solving-school-improvement-workflow-challenges-with-gemini-and-notebooklm",
       "file": "events/event-2P9fl-sandbox-to-systems-a-journey-in-solving-school-improvement-workflow-challenges-with-gemini-and-notebooklm.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2P9fl/sandbox-to-systems-a-journey-in-solving-school-improvement-workflow-challenges-with-gemini-and-notebooklm",
-      "bytes": 117747
+      "bytes": 117873
     },
     {
       "route": "/event/2P9fm/soi-talk-to-ai-every-day-now-an-educators-journey-from-skeptic-to-daily-user",
       "file": "events/event-2P9fm-soi-talk-to-ai-every-day-now-an-educators-journey-from-skeptic-to-daily-user.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2P9fm/soi-talk-to-ai-every-day-now-an-educators-journey-from-skeptic-to-daily-user",
-      "bytes": 106075
+      "bytes": 106063
     },
     {
       "route": "/event/2JqW0/passing-to-session-3",
@@ -276,13 +276,13 @@
       "route": "/event/2PLIo/access-for-all-unlocking-learning-with-assistive-technology-innovation",
       "file": "events/event-2PLIo-access-for-all-unlocking-learning-with-assistive-technology-innovation.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2PLIo/access-for-all-unlocking-learning-with-assistive-technology-innovation",
-      "bytes": 102812
+      "bytes": 103148
     },
     {
       "route": "/event/2PGI8/online-safety-digital-wellness-in-the-age-of-ai",
       "file": "events/event-2PGI8-online-safety-digital-wellness-in-the-age-of-ai.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2PGI8/online-safety-digital-wellness-in-the-age-of-ai",
-      "bytes": 104081
+      "bytes": 104657
     },
     {
       "route": "/event/2P9g1/precision-prompting-supporting-olelo-hawaii-ai-outputs-for-kaiapuni-instruction",
@@ -312,7 +312,7 @@
       "route": "/event/2PQFA/lessons-learned-the-impact-of-processes-in-implementing-ai-for-end-users",
       "file": "events/event-2PQFA-lessons-learned-the-impact-of-processes-in-implementing-ai-for-end-users.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2PQFA/lessons-learned-the-impact-of-processes-in-implementing-ai-for-end-users",
-      "bytes": 99344
+      "bytes": 99583
     },
     {
       "route": "/event/2PL5x/design-for-intelligence-lab-empowering-student-innovation-through-design-thinking-and-ai",
@@ -324,7 +324,7 @@
       "route": "/event/2KUnS/from-papers-to-portfolios-making-thinking-visible",
       "file": "events/event-2KUnS-from-papers-to-portfolios-making-thinking-visible.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2KUnS/from-papers-to-portfolios-making-thinking-visible",
-      "bytes": 104961
+      "bytes": 106015
     },
     {
       "route": "/event/2P9rU/integrating-ai-and-cs-with-codeorg",
@@ -336,7 +336,7 @@
       "route": "/event/2P9gD/driving-success-how-district-and-school-leadership-can-integrate-gemini-and-notebooklm",
       "file": "events/event-2P9gD-driving-success-how-district-and-school-leadership-can-integrate-gemini-and-notebooklm.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2P9gD/driving-success-how-district-and-school-leadership-can-integrate-gemini-and-notebooklm",
-      "bytes": 111238
+      "bytes": 111364
     },
     {
       "route": "/event/2P9fo/llm-wizard-making-ai-work-for-educators-prompt-engineering-for-assessment-preparation",
@@ -354,7 +354,7 @@
       "route": "/event/2P9fi/ai4hawaii-building-a-place-based-resource-hub-for-aina-intelligence",
       "file": "events/event-2P9fi-ai4hawaii-building-a-place-based-resource-hub-for-aina-intelligence.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2P9fi/ai4hawaii-building-a-place-based-resource-hub-for-aina-intelligence",
-      "bytes": 102245
+      "bytes": 102006
     },
     {
       "route": "/event/2PBKj/designing-with-purpose-navigating-the-pbl-project-path-with-google-ai",
@@ -366,7 +366,7 @@
       "route": "/event/2PMu7/sandbox-to-systems-a-journey-in-solving-school-improvement-workflow-challenges-with-gemini-and-notebooklm",
       "file": "events/event-2PMu7-sandbox-to-systems-a-journey-in-solving-school-improvement-workflow-challenges-with-gemini-and-notebooklm.html",
       "url": "https://hidoeaisummit2026.sched.com/event/2PMu7/sandbox-to-systems-a-journey-in-solving-school-improvement-workflow-challenges-with-gemini-and-notebooklm",
-      "bytes": 117723
+      "bytes": 117650
     },
     {
       "route": "/event/2PLkU/thank-you-sweet-treat",
@@ -416,7 +416,7 @@
       "route": "/speaker/jeremybunkleyp",
       "file": "speaker-profiles/speaker-jeremybunkleyp.html",
       "url": "https://hidoeaisummit2026.sched.com/speaker/jeremybunkleyp",
-      "bytes": 93004
+      "bytes": 93110
     },
     {
       "route": "/speaker/nicolec12",
@@ -458,7 +458,7 @@
       "route": "/speaker/20241413",
       "file": "speaker-profiles/speaker-20241413.html",
       "url": "https://hidoeaisummit2026.sched.com/speaker/20241413",
-      "bytes": 91581
+      "bytes": 91575
     },
     {
       "route": "/speaker/sharyl.fujii",
@@ -482,13 +482,13 @@
       "route": "/speaker/garrett.hatakenaka",
       "file": "speaker-profiles/speaker-garrett.hatakenaka.html",
       "url": "https://hidoeaisummit2026.sched.com/speaker/garrett.hatakenaka",
-      "bytes": 91271
+      "bytes": 91377
     },
     {
       "route": "/speaker/201497111",
       "file": "speaker-profiles/speaker-201497111.html",
       "url": "https://hidoeaisummit2026.sched.com/speaker/201497111",
-      "bytes": 92088
+      "bytes": 92194
     },
     {
       "route": "/speaker/josiah.hester",
@@ -548,13 +548,13 @@
       "route": "/speaker/elaine.medina",
       "file": "speaker-profiles/speaker-elaine.medina.html",
       "url": "https://hidoeaisummit2026.sched.com/speaker/elaine.medina",
-      "bytes": 92962
+      "bytes": 93068
     },
     {
       "route": "/speaker/chad_nacapuy.1zdm4g8t",
       "file": "speaker-profiles/speaker-chad_nacapuy.1zdm4g8t.html",
       "url": "https://hidoeaisummit2026.sched.com/speaker/chad_nacapuy.1zdm4g8t",
-      "bytes": 91488
+      "bytes": 91594
     },
     {
       "route": "/speaker/10130404",
@@ -566,7 +566,7 @@
       "route": "/speaker/aenash",
       "file": "speaker-profiles/speaker-aenash.html",
       "url": "https://hidoeaisummit2026.sched.com/speaker/aenash",
-      "bytes": 93216
+      "bytes": 93322
     },
     {
       "route": "/speaker/heather_nekoba.28e7ngdi",
@@ -614,7 +614,7 @@
       "route": "/speaker/20326222",
       "file": "speaker-profiles/speaker-20326222.html",
       "url": "https://hidoeaisummit2026.sched.com/speaker/20326222",
-      "bytes": 90692
+      "bytes": 90798
     },
     {
       "route": "/speaker/peng_ratchaworapong.29tjz1j9",
@@ -638,7 +638,7 @@
       "route": "/speaker/100082671",
       "file": "speaker-profiles/speaker-100082671.html",
       "url": "https://hidoeaisummit2026.sched.com/speaker/100082671",
-      "bytes": 91493
+      "bytes": 91599
     },
     {
       "route": "/speaker/10036135",

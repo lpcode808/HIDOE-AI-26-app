@@ -32,6 +32,7 @@ Read the portfolio-level `/Users/justinlai/Coding/AGENTS.md` and
 
 ## Deployment
 
-
-The root directory is the deployable static artifact. No build step is required.
-Update the service-worker cache version whenever a deploy changes cached assets.
+Run `npm run build` to create the allowlisted static artifact in `dist/`. The Pages
+workflow publishes that directory so raw captures, adapters, and internal docs are
+not public. Update the service-worker cache version whenever a deploy changes cached
+assets.

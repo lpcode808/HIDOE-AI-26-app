@@ -34,3 +34,13 @@ data here.
   content matched the saved capture. Added `review.json`, decoded eight residual
   biography entities, suppressed two name-only biography fragments, and promoted
   this exact capture to `verified`.
+- 2026-06-23 11:51 HST (`2026-06-23T21:51:16.954Z`) — Archived the earlier raw
+  capture as `archive/sched-2026-06-21T085736Z.tar.gz`, then captured all public
+  surfaces again. The normalized data still contains 56 sessions, 48 speakers,
+  and 6 categories and has no semantic changes from the prior verified result.
+  The deep comparison passed for every event and speaker page, so this exact new
+  capture is `verified`.
+
+`data:fetch` writes into a staging directory and replaces `scraped/sched/` only
+after the complete capture succeeds. This prevents a failed repeat fetch or a
+removed route from leaving a mixed snapshot.

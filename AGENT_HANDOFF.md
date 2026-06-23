@@ -92,6 +92,23 @@ The new foundation separates:
    public `lpcode808/HIDOE-AI-26-app` repository, push `main`, enable Pages with
    GitHub Actions as its source, and verify the live URL.
 
+## 2026-06-23 fresh capture pass
+
+- Read the original scraper thread; it contained no source updates beyond the
+  initial capture handoff.
+- Archived the earlier verified raw capture, then fetched all public Sched pages
+  again at `2026-06-23T21:51:16.954Z`.
+- Confirmed the same 56 events, 48 speakers, 56 calendar entries, and 6 categories.
+- Compared normalized output with the prior verified dataset. Only capture/review
+  metadata changed; attendee-facing content is identical.
+- Repeated the deep live comparison across every event and presenter page and
+  renewed `verified` for this exact capture.
+- Made repeat fetches stage a complete snapshot before replacing `scraped/sched/`,
+  preventing stale files or a partially written capture after failure.
+- Regenerated runtime data and bumped the offline cache to v7.
+- Confirmed GitHub CLI authentication is restored for `lpcode808`; initial
+  publication can proceed normally.
+
 ## Risks and gotchas
 
 - `npm run data:build` is supposed to rewrite generated data; `npm test` is not.
@@ -103,5 +120,3 @@ The new foundation separates:
   usable presenter bios, and 47 presenter avatars; missing fields remain `null`.
 - Nine session titles are deliberate repeat offerings at different times; the audit
   confirms their descriptions, presenters, and categories match.
-- GitHub CLI credentials were invalid on 2026-06-23. Do not work around the missing
-  authentication; resume the normal create/push/Pages flow after the user logs in.
