@@ -1,0 +1,2 @@
+# Preserve public source captures byte-for-byte; upstream HTML includes trailing spaces.
+scraped/sched/** -whitespace

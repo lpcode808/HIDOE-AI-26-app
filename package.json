@@ -1,0 +1,16 @@
+{
+  "name": "hidoe-ai-26-conference-guide",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-pages.mjs",
+    "check": "node --check app.js && node --check storage.js && node --check scripts/build-pages.mjs && node --check scripts/fetch-sched.mjs && node --check scripts/check-live-source.mjs && node --check scripts/extract-sched.mjs && node --check scripts/update-generated-data.mjs && node scripts/audit-content.mjs && node scripts/validate-data.mjs && node scripts/storage-roundtrip.mjs && node scripts/static-smoke.mjs",
+    "test": "npm run check",
+    "data:check-live": "node scripts/check-live-source.mjs",
+    "data:fetch": "node scripts/fetch-sched.mjs",
+    "data:extract": "node scripts/extract-sched.mjs",
+    "data:build": "node scripts/update-generated-data.mjs",
+    "serve": "python3 -m http.server 4173"
+  }
+}

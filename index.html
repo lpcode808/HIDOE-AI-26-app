@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#082849">
+  <meta name="description" content="Mobile-first attendee guide for the AI in Education Summit 2026 on July 9, 2026, in Honolulu.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI in Education Summit 2026 — Conference Guide">
+  <meta property="og:description" content="Agenda, presenters, saved sessions, and private notes for a one-day conference.">
+  <meta property="og:url" content="https://lpcode808.github.io/HIDOE-AI-26-app/">
+  <meta property="og:image" content="https://lpcode808.github.io/HIDOE-AI-26-app/assets/brand/summit-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>AI in Education Summit 2026 — Conference Guide</title>
+  <link rel="icon" href="assets/icons/icon-128.png" type="image/png" sizes="128x128">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to conference guide</a>
+
+  <header class="app-header">
+    <div class="masthead">
+      <a class="event-lockup" href="#agenda" aria-label="AI in Education Summit 2026 conference guide home">
+        <img class="event-mark-image" src="assets/icons/icon-128.png" alt="" width="128" height="128">
+        <span>
+          <span class="event-eyebrow" id="eventEyebrow">One-day conference guide</span>
+          <span class="event-name" id="eventName">AI in Education Summit 2026</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <button class="quiet-button" id="shareButton" type="button" aria-label="Share this guide">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0-12 4 4m-4-4L8 7M5 12v7h14v-7"/></svg>
+          <span>Share</span>
+        </button>
+        <a class="official-link" id="officialLink" href="#" target="_blank" rel="noopener" hidden>Official site <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+
+    <nav class="tab-nav" role="tablist" aria-label="Conference guide sections">
+      <button class="tab-button is-active" id="tab-agenda" type="button" role="tab" aria-selected="true" aria-controls="panel-agenda" tabindex="0" data-tab="agenda">Agenda</button>
+      <button class="tab-button" id="tab-people" type="button" role="tab" aria-selected="false" aria-controls="panel-people" tabindex="-1" data-tab="people">People</button>
+      <button class="tab-button" id="tab-my-day" type="button" role="tab" aria-selected="false" aria-controls="panel-my-day" tabindex="-1" data-tab="my-day">My day <span class="tab-count" id="savedCount" hidden></span></button>
+    </nav>
+  </header>
+
+  <main id="mainContent">
+    <section class="event-brief" aria-labelledby="briefTitle">
+      <img class="brand-banner" src="assets/brand/summit-banner.png" alt="Hawaiʻi State Department of Education Artificial Intelligence in Education Summit 2026" width="1600" height="400">
+      <div class="event-brief-copy">
+        <p class="kicker" id="dataStatusLabel">Official Sched data · verified</p>
+        <h1 id="briefTitle">Your day, without the paper shuffle.</h1>
+        <p id="eventDescription">A pocket guide for the Hawaiʻi State Department of Education's AI in Education Summit 2026.</p>
+      </div>
+      <dl class="event-facts" aria-label="Event details">
+        <div>
+          <dt>Date</dt>
+          <dd id="eventDate">Thursday, July 9, 2026</dd>
+        </div>
+        <div>
+          <dt>Place</dt>
+          <dd id="eventPlace">Hilton Hawaiian Village (Waikiki) · Honolulu, Hawaiʻi</dd>
+        </div>
+        <div>
+          <dt>Data</dt>
+          <dd id="datasetSummary">56 official agenda items</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="tab-panel is-active" id="panel-agenda" role="tabpanel" aria-labelledby="tab-agenda" tabindex="0">
+      <div class="section-heading">
+        <div>
+          <p class="kicker">Plan the room-to-room part</p>
+          <h2>One-day agenda</h2>
+        </div>
+        <p class="result-count" id="agendaCount" aria-live="polite"></p>
+      </div>
+
+      <div class="data-notice" id="dataNotice" data-status="verified" role="status">
+        <span class="data-notice-stamp" id="dataNoticeStamp" aria-hidden="true">VERIFIED</span>
+        <div>
+          <strong>The official public schedule is loaded.</strong>
+          <p id="dataStatusMessage">All public agenda and presenter pages match the saved Sched capture. Unpublished room assignments remain blank.</p>
+        </div>
+      </div>
+
+      <div class="agenda-tools" id="agendaTools">
+        <label class="search-field" for="agendaSearch">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg>
+          <span class="sr-only">Search the agenda</span>
+          <input id="agendaSearch" type="search" placeholder="Search sessions, people, rooms…" autocomplete="off">
+        </label>
+        <div class="filter-row" id="trackFilters" role="toolbar" aria-label="Filter agenda by track"></div>
+      </div>
+
+      <div class="agenda-list" id="agendaList"></div>
+    </section>
+
+    <section class="tab-panel" id="panel-people" role="tabpanel" aria-labelledby="tab-people" tabindex="0" hidden>
+      <div class="section-heading">
+        <div>
+          <p class="kicker">Who is in the room</p>
+          <h2>Presenters</h2>
+        </div>
+        <p class="result-count" id="peopleCount" aria-live="polite"></p>
+      </div>
+      <label class="search-field people-search" for="peopleSearch">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg>
+        <span class="sr-only">Search presenters</span>
+        <input id="peopleSearch" type="search" placeholder="Search names, organizations, sessions…" autocomplete="off">
+      </label>
+      <div class="people-list" id="peopleList"></div>
+    </section>
+
+    <section class="tab-panel" id="panel-my-day" role="tabpanel" aria-labelledby="tab-my-day" tabindex="0" hidden>
+      <div class="section-heading my-day-heading">
+        <div>
+          <p class="kicker">Saved only on this device</p>
+          <h2>My day</h2>
+        </div>
+        <div class="my-day-actions">
+          <button class="text-button" id="importButton" type="button">Import</button>
+          <button class="text-button" id="exportButton" type="button">Export</button>
+          <input id="importFile" type="file" accept="application/json,.json" hidden>
+        </div>
+      </div>
+
+      <div class="privacy-note">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+        <p><strong>Your picks and notes stay in this browser.</strong> Nothing is sent to a server. Export a backup before switching devices or clearing browser data.</p>
+      </div>
+
+      <section class="saved-section" aria-labelledby="savedHeading">
+        <div class="subheading-row">
+          <h3 id="savedHeading">Saved sessions</h3>
+          <span id="savedSummary"></span>
+        </div>
+        <div id="savedSessions"></div>
+      </section>
+
+      <section class="quick-notes" aria-labelledby="quickNotesHeading">
+        <div class="subheading-row">
+          <h3 id="quickNotesHeading">Quick notes</h3>
+          <span id="quickNotesStatus" aria-live="polite"></span>
+        </div>
+        <label class="sr-only" for="quickNotes">Conference notes</label>
+        <textarea id="quickNotes" rows="9" placeholder="Questions to ask, people to find, ideas to try…"></textarea>
+      </section>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p><strong id="footerEventName">AI in Education Summit 2026</strong> <span aria-hidden="true">/</span> conference guide</p>
+    <p id="footerSource">Draft data imported from the official public Sched source.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <noscript>
+    <div class="noscript-message">This guide needs JavaScript to load the agenda and save your private notes.</div>
+  </noscript>
+</body>
+</html>

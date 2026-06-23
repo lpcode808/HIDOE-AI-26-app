@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "sourceCapturedAt": "2026-06-21T08:57:36.623Z",
+  "status": "verified",
+  "reviewedAt": "2026-06-21T17:58:01Z",
+  "checks": {
+    "manifestCounts": true,
+    "calendarIds": true,
+    "eventFacts": true,
+    "allEventPages": 56,
+    "allSpeakerProfiles": 48,
+    "relationshipIntegrity": true,
+    "encodedEntityScan": true
+  },
+  "notes": "The public Sched routes, calendar IDs, event facts, all 56 event pages, and all 48 speaker profiles matched the saved capture. Missing descriptions, rooms, categories, bios, and avatars remain explicit rather than inferred."
+}
