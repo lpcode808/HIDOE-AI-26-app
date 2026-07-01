@@ -7,6 +7,7 @@ Hawaiian Village (Waikiki).
 The official public Sched source is now captured and promoted into the runtime:
 56 agenda items, 48 presenter profiles, and 6 published categories. The dataset
 is verified against all public event and presenter pages in the saved capture.
+The July 1 refresh adds published room assignments for the breakout sessions.
 The interface now uses the official summit banner, square icon, and the six
 category colors published by Sched.
 

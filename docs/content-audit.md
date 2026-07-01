@@ -1,6 +1,6 @@
 # Official content audit
 
-Reviewed again 2026-06-23 at 11:51 HST against
+Reviewed again 2026-06-30 at 22:18 HST against
 `https://hidoeaisummit2026.sched.com`.
 
 ## Verification performed
@@ -28,20 +28,18 @@ npm test
 ```
 
 The review marker at `scraped/review.json` applies only to capture
-`2026-06-23T21:51:16.954Z`. The extractor ignores it after any new capture timestamp,
+`2026-07-01T08:17:33.014Z`. The extractor ignores it after any new capture timestamp,
 returning the dataset to `draft` until review is repeated.
 
-The 2026-06-23 normalized result differs from the prior verified capture only in
-capture/review metadata. Session, presenter, track, room, description, and event
-facts are unchanged. The earlier raw capture is preserved at
-`scraped/archive/sched-2026-06-21T085736Z.tar.gz`.
+The 2026-07-01 normalized result keeps the same 56 events, 48 speakers, 56
+calendar entries, and 6 categories. The main attendee-facing change is published
+room assignments for breakout sessions, plus small speaker-profile edits.
 
 ## Explicit official-source gaps
 
 - 7 agenda items have no description: registration, welcome, lunch, three passing
   blocks, and the closing treat.
-- 48 agenda items have no explicit room. Only Sched's real room fields are used;
-  its street-address fallback is not treated as a room.
+- 3 agenda items have no explicit room: the three passing blocks.
 - 3 passing blocks have no presenter.
 - 7 logistical/program blocks have no category.
 - 5 presenters have no usable biography.

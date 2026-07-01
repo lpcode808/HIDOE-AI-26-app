@@ -79,14 +79,11 @@ The new foundation separates:
 
 ## Next pass
 
-1. Confirm whether the 48 sessions without explicit room labels should remain
-   blank or receive assignments later. Do not use Sched's street-address fallback
-   as a room.
-2. Re-run `npm run data:check-live -- --deep` before deciding whether a new source
+1. Re-run `npm run data:check-live -- --deep` before deciding whether a new source
    capture is necessary.
-3. After a new capture, update `scraped/review.json` only after the deep check and
+2. After a new capture, update `scraped/review.json` only after the deep check and
    `npm test` pass; the extractor otherwise returns the dataset to `draft`.
-4. Re-run `npm run data:extract`, `npm run data:build`, and
+3. Re-run `npm run data:extract`, `npm run data:build`, and
    `npm test` whenever the public source changes.
 
 ## 2026-06-23 fresh capture pass
@@ -108,6 +105,15 @@ The new foundation separates:
   and verified the live app, banner, manifest, generated data, People route, and a
   session deep link at `https://lpcode808.github.io/HIDOE-AI-26-app/`.
 
+## 2026-06-30 room-assignment refresh
+
+- Captured the current public Sched source at `2026-07-01T08:17:33.014Z`.
+- Confirmed the same 56 events, 48 speakers, 56 calendar entries, and 6 categories.
+- Integrated newly published room assignments for breakout sessions; only the
+  three passing blocks remain without explicit rooms.
+- Renewed `verified` after a deep live comparison across all event and presenter
+  pages, regenerated runtime data, and bumped the offline cache to v8.
+
 ## Risks and gotchas
 
 - `npm run data:build` is supposed to rewrite generated data; `npm test` is not.
@@ -115,7 +121,7 @@ The new foundation separates:
   the app orphans saved items and notes.
 - Google Fonts are optional and not available offline until locally hosted.
 - The service-worker cache revision is manual.
-- The official capture has 49 session descriptions, 8 explicit room labels, 43
+- The official capture has 49 session descriptions, 53 explicit room labels, 43
   usable presenter bios, and 47 presenter avatars; missing fields remain `null`.
 - Nine session titles are deliberate repeat offerings at different times; the audit
   confirms their descriptions, presenters, and categories match.

@@ -4,9 +4,9 @@ export const DATASET_META = Object.freeze({
   "schemaVersion": 1,
   "status": "verified",
   "sourceUrl": "https://hidoeaisummit2026.sched.com",
-  "sourceCapturedAt": "2026-06-23T21:51:16.954Z",
-  "generatedAt": "2026-06-23T21:52:26.717Z",
-  "reviewedAt": "2026-06-23T21:51:58Z",
+  "sourceCapturedAt": "2026-07-01T08:17:33.014Z",
+  "generatedAt": "2026-07-01T08:18:19.264Z",
+  "reviewedAt": "2026-07-01T08:18:08Z",
   "sessionCount": 56,
   "speakerCount": 48,
   "notes": "Times originate in Sched's UTC calendar export and retain ISO timestamps. Detail pages supply full descriptions, rooms, types, and presenter relationships."
@@ -41,7 +41,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T08:30:00-10:00",
     "endsAt": "2026-07-09T08:45:00-10:00",
     "allDay": false,
-    "room": "Coral 3-5 Ballroom (Main)",
+    "room": "Coral 3-5 Ballroom (Main Stage)",
     "trackIds": [],
     "speakerIds": [
       "jensen.ball"
@@ -59,7 +59,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T08:45:00-10:00",
     "endsAt": "2026-07-09T09:45:00-10:00",
     "allDay": false,
-    "room": "Coral 3-5 Ballroom (Main)",
+    "room": "Coral 3-5 Ballroom (Main Stage)",
     "trackIds": [
       "keynote"
     ],
@@ -95,7 +95,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T10:00:00-10:00",
     "endsAt": "2026-07-09T11:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Sea Pearl 3-4",
     "trackIds": [
       "enhancing-teaching-and-learning"
     ],
@@ -115,7 +115,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T10:00:00-10:00",
     "endsAt": "2026-07-09T11:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "South Pacific 3",
     "trackIds": [
       "enhancing-teaching-and-learning"
     ],
@@ -136,7 +136,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T10:00:00-10:00",
     "endsAt": "2026-07-09T11:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "South Pacific 1",
     "trackIds": [
       "enhancing-teaching-and-learning"
     ],
@@ -157,7 +157,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T10:00:00-10:00",
     "endsAt": "2026-07-09T11:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "South Pacific 2",
     "trackIds": [
       "enhancing-teaching-and-learning"
     ],
@@ -177,7 +177,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T10:00:00-10:00",
     "endsAt": "2026-07-09T11:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Nautilus 2",
     "trackIds": [
       "enhancing-teaching-and-learning"
     ],
@@ -199,7 +199,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T10:00:00-10:00",
     "endsAt": "2026-07-09T11:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Kahili 2",
     "trackIds": [
       "strategic-leadership-and-digital-stewardship"
     ],
@@ -219,7 +219,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T10:00:00-10:00",
     "endsAt": "2026-07-09T11:00:00-10:00",
     "allDay": false,
-    "room": "Coral 3-5 Ballroom (Main)",
+    "room": "Coral 3-5 Ballroom (Main Stage)",
     "trackIds": [
       "strategic-leadership-and-digital-stewardship"
     ],
@@ -239,7 +239,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T10:00:00-10:00",
     "endsAt": "2026-07-09T11:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Coral 2 Ballroom",
     "trackIds": [
       "strategic-leadership-and-digital-stewardship"
     ],
@@ -261,7 +261,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T10:00:00-10:00",
     "endsAt": "2026-07-09T11:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Hibiscus 2",
     "trackIds": [
       "student-creation-inquiry-and-problem-solving"
     ],
@@ -282,7 +282,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T10:00:00-10:00",
     "endsAt": "2026-07-09T11:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Kahili 1",
     "trackIds": [
       "student-creation-inquiry-and-problem-solving"
     ],
@@ -302,7 +302,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T10:00:00-10:00",
     "endsAt": "2026-07-09T11:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Hibiscus 1",
     "trackIds": [
       "transforming-data-insights-into-action"
     ],
@@ -322,7 +322,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T10:00:00-10:00",
     "endsAt": "2026-07-09T11:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "South Pacific 4",
     "trackIds": [
       "workflow-innovation-and-efficiency"
     ],
@@ -342,7 +342,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T10:00:00-10:00",
     "endsAt": "2026-07-09T11:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Sea Pearl 1-2",
     "trackIds": [
       "workflow-innovation-and-efficiency"
     ],
@@ -362,7 +362,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T10:00:00-10:00",
     "endsAt": "2026-07-09T11:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Nautilus 1",
     "trackIds": [
       "workflow-innovation-and-efficiency"
     ],
@@ -382,7 +382,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T10:00:00-10:00",
     "endsAt": "2026-07-09T11:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Coral 1 Ballroom",
     "trackIds": [
       "workflow-innovation-and-efficiency"
     ],
@@ -403,7 +403,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T10:00:00-10:00",
     "endsAt": "2026-07-09T11:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Lehua Room",
     "trackIds": [
       "workflow-innovation-and-efficiency"
     ],
@@ -427,7 +427,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T11:00:00-10:00",
     "endsAt": "2026-07-09T11:45:00-10:00",
     "allDay": false,
-    "room": "Coral 3-5 Ballroom (Main)",
+    "room": "Coral 3-5 Ballroom (Main Stage)",
     "trackIds": [],
     "speakerIds": [
       "jensen.ball"
@@ -445,7 +445,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T11:45:00-10:00",
     "endsAt": "2026-07-09T12:30:00-10:00",
     "allDay": false,
-    "room": "Coral 3-5 Ballroom (Main)",
+    "room": "Coral 3-5 Ballroom (Main Stage)",
     "trackIds": [
       "keynote"
     ],
@@ -481,7 +481,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T12:45:00-10:00",
     "endsAt": "2026-07-09T13:45:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "South Pacific 4",
     "trackIds": [
       "enhancing-teaching-and-learning"
     ],
@@ -501,7 +501,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T12:45:00-10:00",
     "endsAt": "2026-07-09T13:45:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Nautilus 2",
     "trackIds": [
       "enhancing-teaching-and-learning"
     ],
@@ -521,7 +521,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T12:45:00-10:00",
     "endsAt": "2026-07-09T13:45:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Sea Pearl 1-2",
     "trackIds": [
       "enhancing-teaching-and-learning"
     ],
@@ -542,7 +542,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T12:45:00-10:00",
     "endsAt": "2026-07-09T13:45:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "South Pacific 3",
     "trackIds": [
       "enhancing-teaching-and-learning"
     ],
@@ -563,7 +563,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T12:45:00-10:00",
     "endsAt": "2026-07-09T13:45:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "South Pacific 1",
     "trackIds": [
       "enhancing-teaching-and-learning"
     ],
@@ -584,7 +584,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T12:45:00-10:00",
     "endsAt": "2026-07-09T13:45:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Kahili 2",
     "trackIds": [
       "strategic-leadership-and-digital-stewardship"
     ],
@@ -604,7 +604,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T12:45:00-10:00",
     "endsAt": "2026-07-09T13:45:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Hibiscus 2",
     "trackIds": [
       "strategic-leadership-and-digital-stewardship"
     ],
@@ -626,7 +626,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T12:45:00-10:00",
     "endsAt": "2026-07-09T13:45:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "South Pacific 2",
     "trackIds": [
       "student-creation-inquiry-and-problem-solving"
     ],
@@ -646,7 +646,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T12:45:00-10:00",
     "endsAt": "2026-07-09T13:45:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Kahili 1",
     "trackIds": [
       "student-creation-inquiry-and-problem-solving"
     ],
@@ -667,7 +667,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T12:45:00-10:00",
     "endsAt": "2026-07-09T13:45:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Hibiscus 1",
     "trackIds": [
       "transforming-data-insights-into-action"
     ],
@@ -687,7 +687,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T12:45:00-10:00",
     "endsAt": "2026-07-09T13:45:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Nautilus 1",
     "trackIds": [
       "transforming-data-insights-into-action"
     ],
@@ -707,7 +707,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T12:45:00-10:00",
     "endsAt": "2026-07-09T13:45:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Coral 2 Ballroom",
     "trackIds": [
       "workflow-innovation-and-efficiency"
     ],
@@ -727,7 +727,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T12:45:00-10:00",
     "endsAt": "2026-07-09T13:45:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Coral 1 Ballroom",
     "trackIds": [
       "workflow-innovation-and-efficiency"
     ],
@@ -748,7 +748,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T12:45:00-10:00",
     "endsAt": "2026-07-09T13:45:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Lehua Room",
     "trackIds": [
       "workflow-innovation-and-efficiency"
     ],
@@ -770,7 +770,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T12:45:00-10:00",
     "endsAt": "2026-07-09T13:45:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Sea Pearl 3-4",
     "trackIds": [
       "workflow-innovation-and-efficiency"
     ],
@@ -806,7 +806,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T14:00:00-10:00",
     "endsAt": "2026-07-09T15:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Sea Pearl 3-4",
     "trackIds": [
       "enhancing-teaching-and-learning"
     ],
@@ -826,7 +826,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T14:00:00-10:00",
     "endsAt": "2026-07-09T15:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "South Pacific 3",
     "trackIds": [
       "enhancing-teaching-and-learning"
     ],
@@ -847,7 +847,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T14:00:00-10:00",
     "endsAt": "2026-07-09T15:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Sea Pearl 1-2",
     "trackIds": [
       "enhancing-teaching-and-learning"
     ],
@@ -868,7 +868,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T14:00:00-10:00",
     "endsAt": "2026-07-09T15:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Hibiscus 1",
     "trackIds": [
       "enhancing-teaching-and-learning"
     ],
@@ -888,7 +888,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T14:00:00-10:00",
     "endsAt": "2026-07-09T15:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "South Pacific 1",
     "trackIds": [
       "enhancing-teaching-and-learning"
     ],
@@ -909,7 +909,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T14:00:00-10:00",
     "endsAt": "2026-07-09T15:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Coral 2 Ballroom",
     "trackIds": [
       "strategic-leadership-and-digital-stewardship"
     ],
@@ -929,7 +929,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T14:00:00-10:00",
     "endsAt": "2026-07-09T15:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Kahili 2",
     "trackIds": [
       "strategic-leadership-and-digital-stewardship"
     ],
@@ -949,7 +949,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T14:00:00-10:00",
     "endsAt": "2026-07-09T15:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Hibiscus 2",
     "trackIds": [
       "student-creation-inquiry-and-problem-solving"
     ],
@@ -970,7 +970,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T14:00:00-10:00",
     "endsAt": "2026-07-09T15:00:00-10:00",
     "allDay": false,
-    "room": "Coral 3-5 Ballroom (Main)",
+    "room": "Coral 3-5 Ballroom (Main Stage)",
     "trackIds": [
       "student-creation-inquiry-and-problem-solving"
     ],
@@ -990,7 +990,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T14:00:00-10:00",
     "endsAt": "2026-07-09T15:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Kahili 1",
     "trackIds": [
       "student-creation-inquiry-and-problem-solving"
     ],
@@ -1011,7 +1011,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T14:00:00-10:00",
     "endsAt": "2026-07-09T15:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Coral 1 Ballroom",
     "trackIds": [
       "transforming-data-insights-into-action"
     ],
@@ -1032,7 +1032,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T14:00:00-10:00",
     "endsAt": "2026-07-09T15:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Nautilus 2",
     "trackIds": [
       "transforming-data-insights-into-action"
     ],
@@ -1053,7 +1053,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T14:00:00-10:00",
     "endsAt": "2026-07-09T15:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "South Pacific 4",
     "trackIds": [
       "workflow-innovation-and-efficiency"
     ],
@@ -1073,7 +1073,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T14:00:00-10:00",
     "endsAt": "2026-07-09T15:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "South Pacific 2",
     "trackIds": [
       "workflow-innovation-and-efficiency"
     ],
@@ -1093,7 +1093,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T14:00:00-10:00",
     "endsAt": "2026-07-09T15:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Nautilus 1",
     "trackIds": [
       "workflow-innovation-and-efficiency"
     ],
@@ -1113,7 +1113,7 @@ export const SESSIONS = Object.freeze([
     "startsAt": "2026-07-09T14:00:00-10:00",
     "endsAt": "2026-07-09T15:00:00-10:00",
     "allDay": false,
-    "room": null,
+    "room": "Lehua Room",
     "trackIds": [
       "workflow-innovation-and-efficiency"
     ],
@@ -1294,7 +1294,7 @@ export const SPEAKERS = Object.freeze([
   },
   {
     "id": "cecilia.chang",
-    "name": "Cecilia \"CC\" Chang",
+    "name": "Cecilia Chang",
     "role": "State Office Teacher",
     "organization": "Hawaiʻi Teacher Induction Center",
     "bio": "Cecilia “CC” Chang is a lifelong learner and proud public school educator with a background in elementary & middle school project-based learning & tech integration. Currently, CC serves as a State Office Teacher at the Hawaiʻi Teacher Induction Center, where she uplifts beginning teachers through mentorship & community professional development. To foster statewide connections, CC recently launched the Beginning Teacher Tech Hui, a virtual space for new teachers to explore AI tools like Gemini.",
@@ -1560,7 +1560,12 @@ export const SPEAKERS = Object.freeze([
       "d29cfb0921ef50a6702bbd0c0738002c",
       "bdc3271ebcb34165003fc8ee61dfabe5"
     ],
-    "links": [],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://health.hawaiipublicschools.org"
+      }
+    ],
     "sourceUrl": "https://hidoeaisummit2026.sched.com/speaker/nadine.marchessault"
   },
   {
@@ -1770,7 +1775,7 @@ export const SPEAKERS = Object.freeze([
     "name": "Chloe Sato",
     "role": "Secondary Teacher",
     "organization": "Kalani High School",
-    "bio": "Chloe Sato is a teacher at Kalani High School in Honolulu, where she has taught Biology, Marine Science, and Integrated Science for the past four years. Inspired by her own teachers from kindergarten through her graduate studies, she has always been driven by a love of learning–from foundational science to evolutionary biology and ecology, and now the emerging frontier of artificial intelligence. Today, she is equally inspired by her students, whose innovation, curiosity, and strong ethical perspectives shape her approach to teaching. Her work centers on integrating AI into the classroom through a community-focused lens, empowering students to think critically and contribute meaningfully to their community.",
+    "bio": "Chloe Sato is a teacher at Kalani High School in Honolulu, where she has taught Biology, Marine Science, and Integrated Science for the past four years. Inspired by her own teachers from kindergarten through her graduate studies, she has always been driven by a love of learning–from foundational science to evolutionary biology and ecology, and now the emerging frontier of artificial intelligence. Today, she is equally inspired by her students, whose innovation, curiosity, and strong ethical perspectives shape her approach to teaching.",
     "avatarUrl": "https://avatars.sched.co/9/1d/25378156/avatar.jpg.320x320px.jpg?eac",
     "sessionIds": [
       "06c1f75106b947bb6ea88c9c2083a394"

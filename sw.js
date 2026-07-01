@@ -1,4 +1,4 @@
-const CACHE_NAME = "hidoe-ai-26-shell-v7";
+const CACHE_NAME = "hidoe-ai-26-shell-v8";
 const APP_SHELL = [
   "./",
   "./index.html",

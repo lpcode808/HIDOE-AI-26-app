@@ -25,6 +25,6 @@ export const EVENT = Object.freeze({
   dataStatus: {
     state: "verified",
     label: "Official Sched data · verified",
-    message: "All 56 public agenda pages and 48 presenter profiles match the saved Sched capture. Rooms appear only where Sched publishes an explicit room; unpublished room assignments remain blank."
+    message: "All 56 public agenda pages and 48 presenter profiles match the saved Sched capture. Sched now publishes room assignments for breakout sessions; only 3 logistics blocks remain without explicit rooms."
   }
 });
