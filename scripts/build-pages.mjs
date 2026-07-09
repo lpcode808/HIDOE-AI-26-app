@@ -1,4 +1,5 @@
-import { cp, mkdir, rm, writeFile } from "node:fs/promises";
+import { execSync } from "node:child_process";
+import { cp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -32,4 +33,25 @@ for (const relativePath of runtimeFiles) {
 }
 
 await writeFile(path.join(outputRoot, ".nojekyll"), "");
+await stampLastUpdated();
 console.log(`Built ${runtimeFiles.length} runtime files in dist/.`);
+
+async function stampLastUpdated() {
+  let commitDate;
+  try {
+    commitDate = new Date(execSync("git log -1 --format=%cI", { cwd: projectRoot }).toString().trim());
+  } catch {
+    commitDate = new Date();
+  }
+
+  const formatted = `${new Intl.DateTimeFormat("en-US", {
+    dateStyle: "medium",
+    timeStyle: "short",
+    timeZone: "Pacific/Honolulu"
+  }).format(commitDate)} HST`;
+
+  const indexPath = path.join(outputRoot, "index.html");
+  const html = await readFile(indexPath, "utf8");
+  const stamped = html.replace(/<dd id="lastUpdated">[^<]*<\/dd>/, `<dd id="lastUpdated">${formatted}</dd>`);
+  await writeFile(indexPath, stamped);
+}
