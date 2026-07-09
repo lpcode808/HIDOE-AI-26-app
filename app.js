@@ -137,7 +137,7 @@ function emptyState(mark, title, copy) {
 }
 
 function hydrateEvent() {
-  document.title = `${EVENT.name} — Conference Guide`;
+  document.title = `${EVENT.name} — Unofficial Conference Guide`;
   elements.eventEyebrow.textContent = EVENT.eyebrow;
   elements.eventName.textContent = EVENT.name;
   elements.eventDescription.textContent = EVENT.description;
@@ -486,7 +486,7 @@ async function importBackup(file) {
 
 async function shareGuide() {
   const shareData = {
-    title: `${EVENT.name} conference guide`,
+    title: `${EVENT.name} — Unofficial Conference Guide`,
     text: EVENT.description,
     url: EVENT.appUrl || location.href
   };

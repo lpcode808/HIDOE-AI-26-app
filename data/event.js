@@ -4,7 +4,7 @@ export const EVENT = Object.freeze({
   name: "AI in Education Summit 2026",
   shortName: "AI in Education 2026",
   workingTitle: false,
-  eyebrow: "One-day conference guide",
+  eyebrow: "Unofficial one-day conference guide",
   description: "A pocket guide for the Hawaiʻi State Department of Education's AI in Education Summit 2026, built from the official public Sched agenda and presenter directory.",
   timezone: "Pacific/Honolulu",
   dateISO: "2026-07-09",
