@@ -1,4 +1,4 @@
-const CACHE_NAME = "hidoe-ai-26-shell-v8";
+const CACHE_NAME = "hidoe-ai-26-shell-v9";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -8,6 +8,7 @@ const APP_SHELL = [
   "./data/event.js",
   "./data/generated/conference-data.js",
   "./manifest.webmanifest",
+  "./assets/icons/favicon.svg",
   "./assets/brand/summit-banner.png",
   "./assets/icons/icon-128.png",
   "./assets/icons/icon-192.png",

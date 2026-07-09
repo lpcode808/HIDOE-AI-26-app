@@ -15,6 +15,7 @@ const runtimeFiles = [
   "data/event.js",
   "data/generated/conference-data.js",
   "assets/brand/summit-banner.png",
+  "assets/icons/favicon.svg",
   "assets/icons/apple-touch-icon.png",
   "assets/icons/icon-128.png",
   "assets/icons/icon-192.png",
